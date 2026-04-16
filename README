@@ -1,0 +1,27 @@
+# Breast Cancer Detection using ML, DL and QML
+
+This project analyzes the Breast Cancer Wisconsin dataset using Machine Learning, Deep Learning, and Quantum Machine Learning models. The objective is to compare their performance in predicting cancer diagnosis and evaluate the effectiveness of classical and quantum approaches.
+
+## Dataset
+Breast Cancer Wisconsin Dataset
+
+## Approach
+The project implements three different approaches:
+- Machine Learning models
+- Deep Learning models
+- Quantum Machine Learning models
+
+Each model is trained on the dataset and their performance is evaluated and compared.
+
+## Technologies Used
+- Python
+- Scikit-learn
+- TensorFlow
+- Qiskit
+- Jupyter Notebook
+
+## Results
+The models are evaluated using classification metrics such as accuracy and the results are compared to analyze the effectiveness of ML, DL, and QML approaches.
+
+## Author
+Chaturvi P
